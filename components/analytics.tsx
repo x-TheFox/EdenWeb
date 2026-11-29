@@ -1,9 +1,14 @@
 "use client";
 
 import { useEffect } from "react";
-import { initAnalytics } from "@/lib/analytics";
+import { usePathname } from "next/navigation";
+import { capturePageview, initAnalytics } from "@/lib/analytics";
 
 export function Analytics() {
-  useEffect(initAnalytics, []);
+  const pathname = usePathname();
+  useEffect(() => {
+    initAnalytics();
+    capturePageview(pathname);
+  }, [pathname]);
   return null;
 }

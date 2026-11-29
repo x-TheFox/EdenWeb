@@ -13,9 +13,19 @@ export function initAnalytics() {
     capture_exceptions: false,
     disable_session_recording: true,
     person_profiles: "never",
+    before_send: (event) => {
+      // Keep fit answers and test markers in the URL out of analytics.
+      event.properties.$current_url = window.location.origin + window.location.pathname;
+      delete event.properties.$referrer;
+      return event;
+    },
   });
   initialized = true;
-  posthog.capture("$pageview", { route: window.location.pathname });
+}
+
+export function capturePageview(route: string) {
+  if (!initialized) return;
+  posthog.capture("$pageview", { route });
 }
 
 export function captureFunnelEvent(event: string, properties?: Record<string, string>) {
