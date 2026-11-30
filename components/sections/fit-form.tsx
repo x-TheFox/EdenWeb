@@ -227,6 +227,7 @@ export function FitForm() {
             href={bookingLink()}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => captureFunnelEvent("fit_call_booking_opened")}
             className="group mt-8 inline-flex items-center gap-3 rounded-full bg-survey py-2 pl-5 pr-2 font-medium text-survey-ink transition-[transform,background-color] duration-300 hover:bg-survey-soft active:scale-[0.97]"
           >
             Book the fit call
