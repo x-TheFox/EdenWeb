@@ -52,8 +52,8 @@ export default function Services() {
               <h2 className="h2 max-w-[12ch] text-bone">The build follows the need.</h2>
             </div>
             <div className="max-w-[42rem]">
-              <p className="lede">Bring us an AI task, a software idea, or a process that needs a new system.</p>
-              <p className="mt-6 text-bone-dim">We learn the work and agree the scope before choosing the build. Eden does not sell a fixed platform or standard package.</p>
+              <p className="lede">Bring us an AI task, a software idea, or a process that needs a new system. If you are shaping the brief, read our <Link href="/guides/ai-project-planning" className="underline decoration-survey underline-offset-4 hover:text-survey">AI project planning guide</Link>.</p>
+              <p className="mt-6 text-bone-dim">We learn the work and agree the scope before choosing the build. Eden does not sell a fixed platform or standard package. See what shapes <Link href="/guides/custom-ai-project-cost" className="underline decoration-survey underline-offset-4 hover:text-survey">custom AI project costs</Link>.</p>
             </div>
           </div>
         </section>
@@ -70,10 +70,13 @@ export default function Services() {
                 <div>
                   <h3 className="h3 text-bone">{service.title}</h3>
                   <p className="mt-3 text-bone-dim">{service.body}</p>
-                  <Link href={service.href} className="mt-5 inline-block text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">{service.label} ↗</Link>
-                  {service.number === "01" && <Link href="/services/ai-integration" className="ml-6 inline-block text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI integration ↗</Link>}
-                  {service.number === "01" && <Link href="/services/ai-consulting" className="ml-6 inline-block text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI consulting ↗</Link>}
-                  {service.number === "01" && <Link href="/services/ai-automation" className="ml-6 inline-block text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI automation ↗</Link>}
+                  <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
+                    <Link href={service.href} className="text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">{service.label} ↗</Link>
+                    {service.number === "01" && <Link href="/services/ai-agent-development" className="text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI agent development ↗</Link>}
+                    {service.number === "01" && <Link href="/services/ai-integration" className="text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI integration ↗</Link>}
+                    {service.number === "01" && <Link href="/services/ai-consulting" className="text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI consulting ↗</Link>}
+                    {service.number === "01" && <Link href="/services/ai-automation" className="text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI automation ↗</Link>}
+                  </div>
                 </div>
               </div>
             ))}
