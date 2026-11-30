@@ -76,6 +76,7 @@ export default function Services() {
                     {service.number === "01" && <Link href="/services/ai-integration" className="text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI integration ↗</Link>}
                     {service.number === "01" && <Link href="/services/ai-consulting" className="text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI consulting ↗</Link>}
                     {service.number === "01" && <Link href="/services/ai-automation" className="text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI automation ↗</Link>}
+                    {service.number === "01" && <Link href="/services/ai-implementation" className="text-bone underline decoration-survey underline-offset-4 transition-colors hover:text-survey">Explore AI implementation ↗</Link>}
                   </div>
                 </div>
               </div>
