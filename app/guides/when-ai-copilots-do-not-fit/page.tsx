@@ -5,7 +5,7 @@ import { SiteNav } from "@/components/nav/site-nav";
 import { Footer } from "@/components/sections/footer";
 
 export const metadata: Metadata = {
-  title: "When AI copilots cannot follow your approval rules | Edencorp",
+  title: "When AI copilots cannot follow your approval rules",
   description: "Compare custom AI development firms when standard copilots cannot follow approval rules or connect to internal systems.",
   alternates: { canonical: "/guides/when-ai-copilots-do-not-fit" },
 };
