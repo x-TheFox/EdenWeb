@@ -16,6 +16,7 @@ export function Footer() {
           </a>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-moss">
             <Link href="/about" className="transition-colors hover:text-bone">About</Link>
+            <Link href="/careers" className="transition-colors hover:text-bone">Careers</Link>
             <Link href="/privacy" className="transition-colors hover:text-bone">Privacy</Link>
             <span>&copy; {new Date().getFullYear()} Edencorp</span>
             <a href="https://tin.computer" className="inline-flex items-center gap-1 transition-colors hover:text-bone"><svg aria-hidden="true" viewBox="0 0 32 32" className="size-[0.8em]"><rect width="32" height="32" fill="#66DC9D" /></svg>Growth by Tin</a>

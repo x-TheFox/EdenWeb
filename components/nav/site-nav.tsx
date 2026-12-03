@@ -12,6 +12,7 @@ const links = [
   { href: "/#security", label: "Security" },
   { href: "/#faq", label: "FAQ" },
   { href: "/about", label: "About" },
+  { href: "/careers", label: "Careers" },
 ];
 
 export function SiteNav() {
