@@ -1,5 +1,6 @@
 import { Reveal } from "@/components/ui/reveal";
 import { FitForm } from "./fit-form";
+import { site } from "@/lib/site";
 
 export function FitCheck() {
   return (
@@ -17,6 +18,14 @@ export function FitCheck() {
               <li className="flex gap-3"><span aria-hidden className="mt-[0.75em] h-px w-5 shrink-0 bg-survey" />No minimum budget. Pick whichever range is honest.</li>
               <li className="flex gap-3"><span aria-hidden className="mt-[0.75em] h-px w-5 shrink-0 bg-survey" />Your answers go to us and nobody else.</li>
             </ul>
+          </Reveal>
+          <Reveal delay={0.18}>
+            <p className="mt-8 text-[0.9rem] leading-relaxed text-bone-dim">
+              Prefer email?{" "}
+              <a href={`mailto:${site.supportEmail}`} className="break-all text-bone underline decoration-line-strong underline-offset-4 transition-colors hover:text-survey focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-survey">
+                {site.supportEmail}
+              </a>
+            </p>
           </Reveal>
         </div>
         <div className="lg:col-span-8">
