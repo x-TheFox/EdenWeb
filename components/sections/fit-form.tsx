@@ -341,6 +341,10 @@ export function FitForm() {
             (errMsg || (
               <>
                 Something went wrong sending that. Try again, or email{" "}
+                <a className="underline underline-offset-4" href={`mailto:${site.supportEmail}`}>
+                  {site.supportEmail}
+                </a>
+                {" or "}
                 <a className="underline underline-offset-4" href={`mailto:${site.email}`}>
                   {site.email}
                 </a>
