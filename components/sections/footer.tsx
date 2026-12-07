@@ -11,9 +11,14 @@ export function Footer() {
           <p className="mt-4 max-w-[22rem] text-[0.95rem] text-bone-dim">Bespoke AI and software engineering.</p>
         </div>
         <div className="flex flex-col gap-3 text-[0.95rem] md:items-end">
-          <a href={`mailto:${site.email}`} className="text-bone transition-colors hover:text-survey">
-            {site.email}
-          </a>
+          <div className="flex flex-col gap-1 md:items-end">
+            <a href={`mailto:${site.email}`} className="text-bone transition-colors hover:text-survey">
+              {site.email}
+            </a>
+            <a href={`mailto:${site.supportEmail}`} className="text-bone-dim transition-colors hover:text-survey">
+              {site.supportEmail}
+            </a>
+          </div>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-moss">
             <Link href="/about" className="transition-colors hover:text-bone">About</Link>
             <Link href="/privacy" className="transition-colors hover:text-bone">Privacy</Link>
