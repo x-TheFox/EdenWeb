@@ -62,7 +62,7 @@ export default function CustomSoftwareDevelopment() {
             <div className="max-w-[40rem]">
               <p className="lede">Tell us what the software must help people do. We will discuss fit before defining the project.</p>
               <Link href="/#fit" className="mt-8 inline-block text-bone underline decoration-survey underline-offset-8 transition-colors hover:text-survey">Start the fit check ↗</Link>
-              <p className="mt-6 text-[0.95rem] text-bone-dim">Need AI inside the build? <Link href="/services/ai-development" className="text-bone underline decoration-survey underline-offset-4 hover:text-survey">Explore AI development</Link>.</p>
+              <p className="mt-6 text-[0.95rem] text-bone-dim">Need AI inside the build? <Link href="/services/ai-development" className="text-bone underline decoration-survey underline-offset-4 hover:text-survey">Explore AI development</Link>. Comparing firms? <Link href="/guides/how-to-choose-ai-development-agency" className="text-bone underline decoration-survey underline-offset-4 hover:text-survey">Use the agency selection guide</Link>.</p>
             </div>
           </div>
         </section>
