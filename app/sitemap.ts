@@ -6,7 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: site.url, changeFrequency: "monthly", priority: 1 },
     { url: `${site.url}/about`, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${site.url}/services`, lastModified: new Date("2026-12-09"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${site.url}/services`, lastModified: new Date("2026-12-11"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${site.url}/services/ai-agent-development`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${site.url}/services/ai-development`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${site.url}/services/ai-integration`, changeFrequency: "monthly", priority: 0.7 },
@@ -19,7 +19,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/guides/when-to-build-custom-ai`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${site.url}/guides/when-ai-copilots-do-not-fit`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${site.url}/guides/build-ai-assistant-with-human-review`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.7 },
-    { url: `${site.url}/guides/how-to-choose-ai-development-agency`, lastModified: new Date("2026-12-09"), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${site.url}/guides/how-to-choose-ai-development-agency`, lastModified: new Date("2026-12-11"), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${site.url}/guides/ai-agency-vs-in-house`, lastModified: new Date("2026-12-11"), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${site.url}/guides/ai-agency-vs-freelancer`, lastModified: new Date("2026-12-11"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${site.url}/privacy`, changeFrequency: "yearly", priority: 0.3 },
   ];
 }

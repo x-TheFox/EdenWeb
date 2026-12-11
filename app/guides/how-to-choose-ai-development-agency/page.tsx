@@ -48,7 +48,7 @@ export default function AgencySelectionGuide() {
         <div className="max-w-[40rem]">
           <p className="lede">Request a relevant example, a test plan, and the names of the people who will do the work. Check which claims they can show today.</p>
           <p className="mt-6 text-bone-dim">Compare proposals against the same task and the same limits. Eden starts with a fit check, then studies the work before proposing scope and price.</p>
-          <p className="mt-6 text-[0.95rem] text-bone-dim">Still deciding what to build? <Link href="/guides/when-to-build-custom-ai" className="text-bone underline decoration-survey underline-offset-4 hover:text-survey">Choose the right path</Link>. If a standard copilot cannot follow your rules, <Link href="/guides/when-ai-copilots-do-not-fit" className="text-bone underline decoration-survey underline-offset-4 hover:text-survey">compare that case</Link>.</p>
+          <p className="mt-6 text-[0.95rem] text-bone-dim">Still deciding what to build? <Link href="/guides/when-to-build-custom-ai" className="text-bone underline decoration-survey underline-offset-4 hover:text-survey">Choose the right path</Link>. If a standard copilot cannot follow your rules, <Link href="/guides/when-ai-copilots-do-not-fit" className="text-bone underline decoration-survey underline-offset-4 hover:text-survey">compare that case</Link>. Compare an <Link href="/guides/ai-agency-vs-in-house" className="text-bone underline decoration-survey underline-offset-4 hover:text-survey">agency with an in-house team</Link> or an <Link href="/guides/ai-agency-vs-freelancer" className="text-bone underline decoration-survey underline-offset-4 hover:text-survey">agency with a freelancer</Link>.</p>
         </div>
       </section>
     </main>
