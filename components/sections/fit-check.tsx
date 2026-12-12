@@ -25,6 +25,7 @@ export function FitCheck() {
               <a href={`mailto:${site.supportEmail}`} className="break-all text-bone underline decoration-line-strong underline-offset-4 transition-colors hover:text-survey focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-survey">
                 {site.supportEmail}
               </a>
+              <span className="mt-2 block">We check fit before discussing scope and price.</span>
             </p>
           </Reveal>
         </div>
